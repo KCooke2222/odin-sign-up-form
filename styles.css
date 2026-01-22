@@ -1,0 +1,71 @@
+@font-face {
+  font-family: jet-brains;
+  src: url(./JetBrainsMono-VariableFont_wght.woff2);
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+/* Main */
+.main {
+  flex: 2;
+  margin: 60px;
+}
+
+fieldset {
+  display: flex;
+  gap: 16px;
+}
+
+.left-side,
+.right-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sidebar */
+.sidebar {
+  background-image: url("kyle-hinkson--NLQW5yTKYo-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.logo {
+  filter: drop-shadow(0 0 20px rgba(0, 0, 0, 1));
+  font-size: 90px;
+  font-family: "jet-brains";
+
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  margin: auto;
+}
+
+.logo p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+}
+
+.sidebar p:last-of-type {
+  margin-top: auto;
+  text-align: center;
+}
