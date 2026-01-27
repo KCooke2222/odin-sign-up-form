@@ -7,6 +7,8 @@ body {
   display: flex;
   min-height: 100vh;
   margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
 }
 
 .sidebar {
@@ -16,12 +18,28 @@ body {
 /* Main */
 .main {
   flex: 2;
-  margin: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+}
+
+.form-container {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 fieldset {
   display: flex;
   gap: 16px;
+  border: 0px solid #ccc;
+  padding: 20px;
+  width: 100%;
+}
+
+form {
+  max-width: 60ch;
 }
 
 .left-side,
@@ -30,6 +48,53 @@ fieldset {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px 12px;
+}
+
+label {
+  font-size: 10px;
+}
+
+.main p {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 20px;
+  margin: 0px 60px;
+}
+
+button {
+  background-color: #b3d4cd;
+  padding: 10px;
+  border: 0px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  margin-top: 12px;
+  margin: 0px 60px;
+  max-width: 200px;
+  color: white;
+  font-weight: bold;
+}
+
+.form-container p {
+  font-size: 15px;
+}
+
+.main p:last-child {
+  font-size: 15px;
+}
+
+input:invalid {
+  border-color: #c0392b;
+}
+
+a {
+  text-decoration: None;
+  color: #b3d4cd;
 }
 
 /* Sidebar */
@@ -46,7 +111,7 @@ fieldset {
 
 .logo {
   filter: drop-shadow(0 0 20px rgba(0, 0, 0, 1));
-  font-size: 90px;
+
   font-family: "jet-brains";
 
   align-items: center;
@@ -57,6 +122,7 @@ fieldset {
 
 .logo p {
   margin: 0;
+  font-size: 90px;
   line-height: 1.5;
 }
 
